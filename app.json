@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "LibreIntel",
+    "slug": "libreintel-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "libreintel",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.libreintel.mobile"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-document-picker",
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
